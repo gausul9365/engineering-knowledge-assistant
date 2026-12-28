@@ -1,0 +1,5 @@
+FastAPI is a modern Python web framework.
+
+It supports asynchronous programming and automatic API documentation.
+
+RAG combines retrieval with language model generation.

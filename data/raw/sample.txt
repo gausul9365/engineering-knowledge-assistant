@@ -1,0 +1,7 @@
+Company Name: ABC Technologies
+
+Leave Policy:
+Employees receive 20 annual leave days.
+
+Work Policy:
+Employees work five days per week.
