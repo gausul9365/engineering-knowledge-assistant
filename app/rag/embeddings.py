@@ -23,7 +23,7 @@ class EmbeddingModel:
         self.model = model or SentenceTransformer(model_name)
 
         self.dimension = (
-            self.model.get_embedding_dimension()
+            self.model.get_sentence_embedding_dimension()
         )
 
     def embed_documents(
